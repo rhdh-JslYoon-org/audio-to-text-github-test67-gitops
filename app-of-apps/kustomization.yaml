@@ -1,0 +1,10 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:
+  rhtap/gitops: audio-to-text-github-test67
+  janus-idp.io/tekton: audio-to-text-github-test67
+  backstage.io/kubernetes-id: audio-to-text-github-test67
+  backstage.io/kubernetes-namespace: audio-to-text-github-test67
+  app.kubernetes.io/part-of: audio-to-text-github-test67
+resources:
+  - application-dev.yaml

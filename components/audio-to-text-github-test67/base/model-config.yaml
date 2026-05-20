@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: audio-to-text-github-test67-model-config
+data:
+  MODEL_ENDPOINT: "http://0.0.0.0:8001"
+  MODEL_NAME: ""
